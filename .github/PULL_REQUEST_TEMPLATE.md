@@ -10,7 +10,7 @@
 
 ## Checklist
 
-- [ ] `flake8`, `black --check` and `pytest -q` pass (see CONTRIBUTING.md)
+- [ ] `flake8`, `black --check` and `pytest -q` pass (see .github/CONTRIBUTING.md)
 - [ ] New behaviour and bug fixes come with tests (a bug fix with a regression test that fails without the fix)
 - [ ] New commands are hybrid (`!name` and `/name`) and have an entry in the locales and in `docs/source/commands.md`
 - [ ] Docs in `README.md` and `docs/source/` and `CHANGELOG.md` updated when behaviour or configuration changes

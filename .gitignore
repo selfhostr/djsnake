@@ -66,10 +66,9 @@ downloads/
 *.log
 logs/
 
-# Persistent bot data (themes, logos); the directory itself is kept so that
-# Docker does not create it as root.
-/data/*
-!/data/.gitkeep
+# Persistent bot data (themes, logos), created at runtime.
+/data/
+
 
 # Testing
 .pytest_cache/

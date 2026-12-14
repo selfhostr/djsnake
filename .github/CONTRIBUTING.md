@@ -1,6 +1,6 @@
 # Contributing
 
-Issues and pull requests are welcome on [GitHub](https://github.com/selfhostr/djsnake). For an architecture overview and the module map, read [the architecture page](docs/source/architecture.md). The bot lives in the `djsnake/` package; `bot.py` is the entry point.
+Issues and pull requests are welcome on [GitHub](https://github.com/selfhostr/djsnake). For an architecture overview and the module map, read [the architecture page](../docs/source/architecture.md). The bot lives in the `djsnake/` package; `bot.py` is the entry point.
 
 ## Setup
 
@@ -32,7 +32,7 @@ Run `pytest` (after `pip install -r requirements-dev.txt`). The suite in `tests/
 
 End-to-end tests (`tests/e2e/`, marked `e2e`, left out of a plain `pytest`) run the real FFmpeg pipeline on media generated at run time and drive the real clip page in headless Chromium. Run them with `python -m playwright install chromium` once, then `pytest -m e2e` (ffmpeg needed on `PATH`).
 
-Playback in Discord itself still needs a hand test: run the bot against a test server and try your change, for example `!play <youtube url>`, plus the clip page if you touched `web/`. The [contributing docs](docs/source/contributing.md#manual-test-on-a-real-discord-server) have a 20-minute checklist covering every feature.
+Playback in Discord itself still needs a hand test: run the bot against a test server and try your change, for example `!play <youtube url>`, plus the clip page if you touched `web/`. The [contributing docs](../docs/source/contributing.md#manual-test-on-a-real-discord-server) have a 20-minute checklist covering every feature.
 
 ## Pull requests
 

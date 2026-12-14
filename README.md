@@ -13,6 +13,7 @@ Create an application and a bot in the [Discord Developer Portal](https://discor
 ```bash
 git clone https://github.com/selfhostr/djsnake.git && cd djsnake
 cp .env.example .env        # set DISCORD_TOKEN
+mkdir -p data               # owned by you (UID 1000), not root
 docker compose pull && docker compose up -d
 ```
 

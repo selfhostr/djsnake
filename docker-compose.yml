@@ -13,7 +13,8 @@ services:
     env_file:
       - .env
     # Persistent data: per-server clip page themes and logos (DATA_DIR). The
-    # container runs as UID 1000, which must be able to write ./data.
+    # container runs as UID 1000, which must be able to write ./data: create it
+    # first with `mkdir -p data`, or Docker creates it as root.
     volumes:
       - ./data:/app/data
       # Optional YouTube cookies (age-restricted / members-only videos), read-only;
